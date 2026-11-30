@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>โรงเรียนบ้านหาดเสือเต้น · Bhanhadsuaten School</title>
+  <meta name="description" content="โรงเรียนบ้านหาดเสือเต้น (Bhanhadsuaten School) สังกัด สพป.อุตรดิตถ์ เขต 1 ตำบลคุ้งตะเภา อำเภอเมืองอุตรดิตถ์ จังหวัดอุตรดิตถ์ 53000">
+  <link rel="icon" type="image/jpeg" href="assets/school-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/apple-theme.css">
+</head>
+<body>
+
+  <!-- Facebook SDK for Page Plugin -->
+  <div id="fb-root"></div>
+  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/th_TH/sdk.js#xfbml=1&version=v21.0"></script>
+
+  <!-- ==================== 1. GLOBAL NAV (44px Pure Black) ==================== -->
+  <nav class="global-nav" aria-label="Global Navigation">
+    <div class="global-nav-container">
+      <a class="global-nav-brand" href="#overview" aria-label="โรงเรียนบ้านหาดเสือเต้น หน้าแรก">
+        <img src="assets/school-logo.jpg" alt="ตราประจำโรงเรียน" width="20" height="20">
+        <span>หาดเสือเต้น</span>
+      </a>
+
+      <ul class="global-nav-links">
+        <li><a href="#overview">ภาพรวม</a></li>
+        <li><a href="#moral">โรงเรียนคุณธรรม</a></li>
+        <li><a href="#news">ข่าวกิจกรรม</a></li>
+        <li><a href="#history">ประวัติศาสตร์</a></li>
+        <li><a href="#governance">การบริหาร</a></li>
+        <li><a href="#services">สารสนเทศ</a></li>
+        <li><a href="#gallery">แกลเลอรี</a></li>
+        <li><a href="#contact">ติดต่อเรา</a></li>
+      </ul>
+
+      <div class="global-nav-actions">
+        <button class="global-nav-icon-btn" id="openSearchBtn" type="button" aria-label="ค้นหา (Ctrl+K)" title="ค้นหา (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+        </button>
+
+        <a class="global-nav-icon-btn" href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener" aria-label="Facebook โรงเรียนบ้านหาดเสือเต้น" title="Facebook โรงเรียนบ้านหาดเสือเต้น">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z"/>
+          </svg>
+        </a>
+
+        <button class="global-nav-icon-btn global-nav-mobile-toggle" id="globalNavMobileToggle" type="button" aria-label="เมนู">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== 2. SUB-NAV FROSTED (52px Parchment 80%) ==================== -->
+  <header class="sub-nav-frosted" aria-label="Sub Navigation">
+    <div class="sub-nav-container">
+      <div class="sub-nav-left">
+        <a class="sub-nav-title" href="#overview">โรงเรียนบ้านหาดเสือเต้น</a>
+        <span class="sub-nav-subtitle">สพป.อุตรดิตถ์ เขต 1</span>
+      </div>
+
+      <div class="sub-nav-right">
+        <nav class="sub-nav-menu" aria-label="In-page Navigation">
+          <a href="#overview">ภาพรวม</a>
+          <a href="#moral">โรงเรียนคุณธรรม</a>
+          <a href="#news">ข่าวกิจกรรม</a>
+          <a href="#history">ประวัติศาสตร์</a>
+          <a href="#governance">การบริหาร</a>
+          <a href="#contact">ติดต่อ</a>
+        </nav>
+        <a class="sub-nav-btn" href="#contact">ติดต่อโรงเรียน</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== TILE 1: MAIN HERO (Pure White #ffffff) ==================== -->
+    <section class="product-tile tile-light" id="overview" aria-labelledby="heroTitle">
+      <div class="tile-container">
+        <div class="kicker">สำนักงานเขตพื้นที่การศึกษาประถมศึกษาอุตรดิตถ์ เขต 1</div>
+        <h1 class="hero-display" id="heroTitle">โรงเรียนบ้านหาดเสือเต้น.</h1>
+        <p class="lead"><span class="js-school-age">73</span> ปี แหล่งเรียนรู้เปี่ยมคุณธรรม ริมแม่น้ำน่าน</p>
+        <p class="body-text" style="color:var(--ink-muted-80); margin-bottom: 6px;">
+          <strong class="body-strong">คติพจน์:</strong> อตฺตานํ ทมยนฺติ ปณฺฑิตา · บัณฑิตย่อมฝึกตน
+        </p>
+
+        <div class="cta-group">
+          <a class="button-primary" href="#moral">สำรวจโรงเรียนคุณธรรม</a>
+          <a class="button-secondary-pill" href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener">
+            ติดตามบน Facebook ↗
+          </a>
+        </div>
+
+        <!-- Featured Product Render with Fallback Placeholder -->
+        <div class="product-image-frame">
+          <img src="assets/hero-campus.jpg"
+               alt="ทัศนียภาพโรงเรียนบ้านหาดเสือเต้นริมแม่น้ำน่าน ตำบลคุ้งตะเภา อำเภอเมืองอุตรดิตถ์"
+               width="1600" height="900" loading="eager"
+               onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%25%22 stop-color=%22%230d2464%22/><stop offset=%22100%25%22 stop-color=%22%230066cc%22/></linearGradient></defs><rect width=%221600%22 height=%22900%22 fill=%22url(%23g)%22/><circle cx=%221300%22 cy=%22180%22 r=%22260%22 fill=%22%23ff7a1a%22 opacity=%220.22%22/><path d=%22M0 680 Q400 610 800 690 T1600 660 L1600 900 L0 900 Z%22 fill=%22%232997ff%22 opacity=%220.3%22/><text x=%22800%22 y=%22420%22 fill=%22%23ffffff%22 font-family=%22sans-serif%22 font-size=%2254%22 font-weight=%22bold%22 text-anchor=%22middle%22>โรงเรียนบ้านหาดเสือเต้น</text><text x=%22800%22 y=%22490%22 fill=%22%23dbe4ff%22 font-family=%22sans-serif%22 font-size=%2230%22 text-anchor=%22middle%22>ตำบลคุ้งตะเภา อำเภอเมืองอุตรดิตถ์ จังหวัดอุตรดิตถ์ (เพิ่มรูป assets/hero-campus.jpg)</text></svg>';">
+        </div>
+
+        <!-- Apple Minimalist Spec Bar -->
+        <div class="specs-bar">
+          <div class="spec-item">
+            <div class="spec-num">2496</div>
+            <div class="spec-label">ปีที่ก่อตั้ง (16 พฤษภาคม)</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num"><span class="js-school-age">73</span> ปี</div>
+            <div class="spec-label">เคียงคู่ชุมชนหาดเสือเต้น</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num">27-2-50</div>
+            <div class="spec-label">ไร่-งาน-ตร.ว. พื้นที่สถานศึกษา</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num">ป.1–ม.3</div>
+            <div class="spec-label">โอกาสทางการศึกษาถึง ม.ต้น</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TILE 2: FEATURED FOCUS (Dark Canvas #272729) ==================== -->
+    <section class="product-tile tile-dark" id="moral" aria-labelledby="moralTitle">
+      <div class="tile-container">
+        <div class="kicker kicker-on-dark">คุณธรรมอัตลักษณ์ สพฐ.</div>
+        <h2 class="display-lg" id="moralTitle" style="color:#ffffff;">โรงเรียนคุณธรรม.</h2>
+        <p class="lead" style="color:var(--body-muted);">๔ ด้านหลัก ๒๔ ตัวบ่งชี้ความดีที่จับต้องได้จริง</p>
+        <p class="body-text" style="color:var(--body-muted); max-width:640px; margin:0 auto 20px;">
+          การขับเคลื่อนคุณธรรมจริยธรรมของโรงเรียนบ้านหาดเสือเต้น ผ่านกระบวนการมีส่วนร่วมของสถานศึกษา ผู้บริหาร คณะครู และนักเรียน
+        </p>
+
+        <div class="cta-group">
+          <a class="button-primary" href="https://sites.google.com/uru.ac.th/banhadsueaten-school/โรงเรยนคณธรรม/ยทธศาสตรโรงเรยนคณธรรม" target="_blank" rel="noopener">
+            ยุทธศาสตร์โรงเรียนคุณธรรม ↗
+          </a>
+          <a class="button-secondary-pill button-secondary-pill-on-dark" href="https://sites.google.com/uru.ac.th/banhadsueaten-school/โรงเรยนคณธรรม/โรงเรยนดตองมทยน" target="_blank" rel="noopener">
+            โรงเรียนดีต้องมีที่ยืน ↗
+          </a>
+        </div>
+
+        <!-- Featured Product Render on dark tile with Fallback -->
+        <div class="product-image-frame">
+          <img src="assets/moral-community.jpg"
+               alt="กิจกรรมการเรียนรู้โรงเรียนคุณธรรมและการอนุรักษ์สิ่งแวดล้อมริมแม่น้ำน่าน"
+               width="1600" height="900" loading="lazy"
+               onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22><defs><linearGradient id=%22m%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%25%22 stop-color=%22%231c1c1e%22/><stop offset=%22100%25%22 stop-color=%22%232c3e50%22/></linearGradient></defs><rect width=%221600%22 height=%22900%22 fill=%22url(%23m)%22/><circle cx=%22320%22 cy=%22240%22 r=%22220%22 fill=%22%232997ff%22 opacity=%220.15%22/><text x=%22800%22 y=%22420%22 fill=%22%23ffffff%22 font-family=%22sans-serif%22 font-size=%2250%22 font-weight=%22bold%22 text-anchor=%22middle%22>โรงเรียนคุณธรรม สพฐ. ๔ ด้าน ๒๔ ตัวบ่งชี้</text><text x=%22800%22 y=%22490%22 fill=%22%23cccccc%22 font-family=%22sans-serif%22 font-size=%2228%22 text-anchor=%22middle%22>สถานศึกษา · ผู้บริหาร · ครู · นักเรียน (เพิ่มรูป assets/moral-community.jpg)</text></svg>';">
+        </div>
+
+        <!-- Interactive 4 Pillars Tabs -->
+        <div style="margin-top: 48px;">
+          <h3 class="tagline" style="color:#ffffff;">เลือกสำรวจตัวบ่งชี้ ๔ ด้าน</h3>
+          <div class="pillars-tabs" id="pillarTabs"></div>
+          <div class="pillar-content-box" id="pillarContent"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TILE 3: LATEST NEWS & FACEBOOK (Parchment #f5f5f7) ==================== -->
+    <section class="product-tile tile-parchment" id="news" aria-labelledby="newsTitle">
+      <div class="tile-container">
+        <div class="kicker">ข่าวสารและความเคลื่อนไหว</div>
+        <h2 class="display-lg" id="newsTitle">กิจกรรมและชุมชน.</h2>
+        <p class="lead">ติดตามผลงานนักเรียน โครงการพัฒนา และพลังแห่งความร่วมใจ</p>
+
+        <!-- Dynamic Category Filter Pills -->
+        <div class="news-filter-bar" id="newsFilterBar" role="tablist" aria-label="หมวดหมู่ข่าวสาร"></div>
+
+        <!-- News & Facebook Layout Grid -->
+        <div class="news-hub-layout">
+          <!-- Left: Dynamic Activity Cards from data.js -->
+          <div class="utility-grid news-cards-container" id="dynamicNewsGrid" style="margin-top: 0;"></div>
+
+          <!-- Right: Live Facebook Page Feed -->
+          <aside class="fb-feed-card" aria-label="ฟีดข่าวจาก Facebook โรงเรียนบ้านหาดเสือเต้น">
+            <div class="fb-feed-header">
+              <span class="utility-card-badge" style="background: rgba(0, 102, 204, 0.1); color: var(--primary); margin-bottom: 0;">อัปเดตสดจากเพจ</span>
+              <a class="text-link" style="font-size: 14px;" href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener">
+                เปิดเพจเต็ม ↗
+              </a>
+            </div>
+
+            <div class="fb-plugin-wrapper">
+              <div class="fb-page"
+                   data-href="https://www.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/"
+                   data-tabs="timeline"
+                   data-width="360"
+                   data-height="500"
+                   data-small-header="true"
+                   data-adapt-container-width="true"
+                   data-hide-cover="false"
+                   data-show-facepile="false">
+                <blockquote cite="https://www.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" class="fb-xfbml-parse-ignore">
+                  <a href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener">
+                    กำลังโหลดโพสต์จากเพจ โรงเรียนบ้านหาดเสือเต้น...
+                  </a>
+                </blockquote>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+<!-- ==================== TILE 3.5: PHOTO GALLERY (Pure White #ffffff) ==================== -->
+    <section class="product-tile tile-light" id="gallery" aria-labelledby="galleryTitle">
+      <div class="tile-container">
+        <div class="kicker">ภาพบรรยากาศและกิจกรรม</div>
+        <h2 class="display-lg" id="galleryTitle">แกลเลอรีโรงเรียนบ้านหาดเสือเต้น.</h2>
+        <p class="lead">บันทึกความทรงจำ ความภาคภูมิใจ และวิถีการเรียนรู้ริมแม่น้ำน่าน</p>
+
+        <!-- Dynamic Gallery Grid -->
+        <div class="gallery-grid" id="dynamicGalleryGrid"></div>
+
+        <div style="margin-top: 32px;">
+          <a class="button-secondary-pill" href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener">
+            ชมอัลบั้มภาพทั้งหมดบน Facebook ↗
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== TILE 4: HERITAGE & HISTORY (Near-Black Tile 2 #2a2a2c) ==================== -->
+    <section class="product-tile tile-dark-2" id="history" aria-labelledby="historyTitle">
+      <div class="tile-container">
+        <div class="kicker kicker-on-dark">ประวัติศาสตร์ <span class="js-school-age">73</span> ปี</div>
+        <h2 class="display-lg" id="historyTitle" style="color:#ffffff;">จากศาลาวัด สู่พื้นที่ ๒๗ ไร่.</h2>
+        <p class="lead" style="color:var(--body-muted);">เรื่องราวแห่งความเสียสละและแรงศรัทธาของชุมชนบ้านหาดเสือเต้น</p>
+        <p class="lead-airy" style="color:var(--body-muted); max-width:760px; margin:0 auto 36px;">
+          “เริ่มจากศาลาการเปรียญวัดหาดเสือเต้นในปี พ.ศ. 2496 สู่อาคารเรียนถาวรบนที่ดิน 27 ไร่ 2 งาน 50 ตารางวา ซึ่งชุมชนและคณะครูร่วมกันสร้างขึ้น”
+        </p>
+
+        <div class="timeline-grid">
+          <div class="timeline-card">
+            <div class="timeline-year">2496</div>
+            <div class="timeline-title">ก่อตั้งโรงเรียนบ้านงิ้วงาม ๒</div>
+            <div class="timeline-desc">ผู้ใหญ่มี อินยา เป็นหัวหน้าขอแยกนักเรียนมาเรียนที่ศาลาการเปรียญวัดหาดเสือเต้น เมื่อวันที่ 16 พฤษภาคม 2496</div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-year">2499</div>
+            <div class="timeline-title">แยกเป็นโรงเรียนเอกเทศ</div>
+            <div class="timeline-desc">ทางราชการอนุมัติแยกเป็นโรงเรียนเอกเทศ และเปลี่ยนชื่อตามหมู่บ้านว่า “โรงเรียนบ้านหาดเสือเต้น” เมื่อ 1 มกราคม 2499</div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-year">2512</div>
+            <div class="timeline-title">อาคารเรียนถาวรหลังแรก</div>
+            <div class="timeline-desc">คณะกรรมการมอบที่ดิน 27 ไร่ 2 งาน 50 ตร.ว. ห่างจากวัด 500 เมตร อบจ.อุตรดิตถ์ สนับสนุนสร้างอาคาร ป.1 ฉ. 3 ห้องเรียน</div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-year">2516–21</div>
+            <div class="timeline-title">หอประชุมและโรงอาหาร</div>
+            <div class="timeline-desc">ก่อสร้างหอประชุม โรงอาหารแบบ 312 และต่อเติมอาคารเรียนแบบ ป.1 ฉ. เพิ่มเติมเพื่อรองรับจำนวนนักเรียนที่เพิ่มขึ้น</div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-year">2524–38</div>
+            <div class="timeline-title">สนามกีฬาและอาคารอเนกประสงค์</div>
+            <div class="timeline-desc">สร้างสนามบาสเกตบอล ถังน้ำฝน กรช. รั้วคอนกรีต และอาคารอเนกประสงค์จาก สปช. พร้อมประตูเหล็กจากโรงงานน้ำตาลไทยเอกลักษณ์</div>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-year">2549–51</div>
+            <div class="timeline-title">เรือนดนตรีไทยและระบบประปา</div>
+            <div class="timeline-desc">สร้างเรือนดนตรีไทยและศาลากลางน้ำจากไม้เก่าบ้านพักครู และรับมอบระบบประปาไฟฟ้าจากประเทศญี่ปุ่นผ่านสโมสรโรตารี่ศิลาอาสน์</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TILE 5: ADMINISTRATION & GOVERNANCE (Pure White #ffffff) ==================== -->
+    <section class="product-tile tile-light" id="governance" aria-labelledby="govTitle">
+      <div class="tile-container">
+        <div class="kicker">โครงสร้างสถานศึกษา</div>
+        <h2 class="display-lg" id="govTitle">การบริหารและการมีส่วนร่วม.</h2>
+        <p class="lead">การบริหารสถานศึกษา ๔ ด้าน เพื่อพัฒนาคุณภาพผู้เรียนอย่างยั่งยืน</p>
+
+        <div class="org-grid">
+          <div class="director-card">
+            <img class="director-avatar-img" src="assets/krupraw.png" alt="นางสาวแพรวนภา รุ่งเรืองโชติสกุล รักษาการในตำแหน่งผู้อำนวยการโรงเรียนบ้านหาดเสือเต้น">
+            <div class="director-info">
+              <span class="caption-strong" style="color:var(--primary);">ผู้บริหารสถานศึกษา</span>
+              <h3>นางสาวแพรวนภา รุ่งเรืองโชติสกุล</h3>
+              <p class="body-text" style="color:var(--ink-muted-80);">รักษาการในตำแหน่งผู้อำนวยการโรงเรียนบ้านหาดเสือเต้น</p>
+              <div style="margin-top: 14px;">
+                <a class="text-link" href="https://sites.google.com/uru.ac.th/banhadsueaten-school/ขอมลพนฐาน/ขอมลบคลากรทางการศกษา" target="_blank" rel="noopener">
+                  ข้อมูลบุคลากรครู ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-overview-card">
+            <span class="caption-strong" style="color:var(--ink-muted-80);">โครงสร้าง ๔ ฝ่ายงาน สพฐ.</span>
+            <h3>การบริหารสถานศึกษา</h3>
+            <ul class="org-pillars-list">
+              <li>บริหารวิชาการ</li>
+              <li>บริหารงบประมาณ</li>
+              <li>บริหารงานบุคคล</li>
+              <li>บริหารทั่วไป</li>
+            </ul>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+              <span class="caption" style="color:var(--ink-muted-48);">ร่วมกับคณะกรรมการสถานศึกษาขั้นพื้นฐาน</span>
+              <a class="text-link" href="https://sites.google.com/uru.ac.th/banhadsueaten-school/ขอมลพนฐาน/โครงสราง" target="_blank" rel="noopener">
+                แผนภูมิโครงสร้าง ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TILE 6: INFORMATION SERVICES (Parchment #f5f5f7) ==================== -->
+    <section class="product-tile tile-parchment" id="services" aria-labelledby="servicesTitle">
+      <div class="tile-container">
+        <div class="kicker">บริการข้อมูลดิจิทัล</div>
+        <h2 class="display-lg" id="servicesTitle">ระบบสารสนเทศสถานศึกษา.</h2>
+        <p class="lead">เข้าถึงข้อมูลนักเรียน ปฏิทินการศึกษา และเอกสารออนไลน์ได้ตลอดเวลา</p>
+
+        <div class="utility-grid">
+          <article class="store-utility-card">
+            <span class="utility-card-badge">ข้อมูลนักเรียน</span>
+            <h3 class="utility-card-title">พหุปัญญารายบุคคล</h3>
+            <p class="utility-card-desc">
+              ระบบบันทึกและประเมินพหุปัญญานักเรียน ป.1 ถึง ม.3 ปีการศึกษา 2567 เพื่อส่งเสริมศักยภาพเฉพาะบุคคล
+            </p>
+            <div class="utility-card-footer">
+              <a class="text-link" href="https://sites.google.com/uru.ac.th/banhadsueaten-school/พหปญญารายบคคล" target="_blank" rel="noopener">เปิดเอกสาร ↗</a>
+            </div>
+          </article>
+
+          <article class="store-utility-card">
+            <span class="utility-card-badge">กำหนดการ</span>
+            <h3 class="utility-card-title">ปฏิทินกิจกรรมโรงเรียน</h3>
+            <p class="utility-card-desc">
+              ตรวจสอบกำหนดการกิจกรรม การเรียนการสอน และวันสำคัญตลอดปีการศึกษาผ่าน Google Calendar
+            </p>
+            <div class="utility-card-footer">
+              <a class="text-link" href="https://calendar.google.com/calendar/embed?src=u63031020150%40uru.ac.th" target="_blank" rel="noopener">ดูปฏิทิน ↗</a>
+            </div>
+          </article>
+
+          <article class="store-utility-card">
+            <span class="utility-card-badge">คลังเอกสาร</span>
+            <h3 class="utility-card-title">Google Drive & Google Sites</h3>
+            <p class="utility-card-desc">
+              เข้าชมคลังภาพกิจกรรม ไฟล์เอกสารราชการ แบบฟอร์ม และเว็บไซต์ต้นฉบับของโรงเรียนบ้านหาดเสือเต้น
+            </p>
+            <div class="utility-card-footer">
+              <a class="text-link" href="https://drive.google.com/drive/folders/14iVMS_cVOnLgVCRzPft0zraNzrbJgPQ8" target="_blank" rel="noopener">คลัง Drive ↗</a>
+              <a class="text-link" href="https://sites.google.com/uru.ac.th/banhadsueaten-school/หนาแรก" target="_blank" rel="noopener">Google Sites ↗</a>
+            </div>
+            <!-- Document Download List -->
+        <div class="doc-center-box">
+          <div class="doc-center-head">
+            <h3 class="tagline" style="margin: 0;">ศูนย์รวมเอกสารและแบบฟอร์มออนไลน์</h3>
+            <span class="caption" style="color: var(--ink-muted-48);">คลิกเพื่อเปิดดูหรือดาวน์โหลด</span>
+          </div>
+          <div class="doc-list" id="dynamicDocList"></div>
+        </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TILE 7: CONTACT & MAP (Pure White #ffffff) ==================== -->
+    <section class="product-tile tile-light" id="contact" aria-labelledby="contactTitle">
+      <div class="tile-container">
+        <div class="kicker">ติดต่อและที่ตั้ง</div>
+        <h2 class="display-lg" id="contactTitle">พร้อมต้อนรับสู่หาดเสือเต้น.</h2>
+        <p class="lead">ตำบลคุ้งตะเภา อำเภอเมืองอุตรดิตถ์ จังหวัดอุตรดิตถ์</p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 class="tagline" style="margin-bottom: 20px;">ข้อมูลการติดต่อสถานศึกษา</h3>
+            <dl class="contact-dl">
+              <dt>ชื่อโรงเรียน</dt>
+              <dd><strong>โรงเรียนบ้านหาดเสือเต้น</strong><br><span style="color:var(--ink-muted-48); font-size:14px;">Bhanhadsuaten School</span></dd>
+              <dt>สังกัด</dt>
+              <dd>สำนักงานเขตพื้นที่การศึกษาประถมศึกษาอุตรดิตถ์ เขต 1</dd>
+              <dt>ที่อยู่</dt>
+              <dd>ทางหลวงจังหวัดหมายเลข 1213 ตำบลคุ้งตะเภา อำเภอเมืองอุตรดิตถ์ จังหวัดอุตรดิตถ์ 53000</dd>
+              <dt>พิกัด GPS</dt>
+              <dd>17.658317, 100.186383 (Plus Code: M55P+8H6)</dd>
+              <dt>Facebook</dt>
+              <dd><a class="text-link" href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener">โรงเรียนบ้านหาดเสือเต้น ↗</a></dd>
+            </dl>
+
+            <div style="display:flex; gap:10px; margin-top:auto; padding-top:24px; flex-wrap:wrap;">
+              <button class="button-secondary-pill" id="copyAddressBtn" type="button" style="font-size:14px; padding:8px 16px;">คัดลอกที่อยู่</button>
+              <button class="button-secondary-pill" id="copyGpsBtn" type="button" style="font-size:14px; padding:8px 16px;">คัดลอกพิกัด GPS</button>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <svg viewBox="0 0 520 240" role="img" aria-label="แผนที่โรงเรียนบ้านหาดเสือเต้น ริมแม่น้ำน่าน">
+              <rect width="520" height="240" fill="#edf2f9"/>
+              <path d="M-10 190C120 165 220 135 300 105S440 45 530 35" fill="none" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+              <path d="M250 -10C262 55 270 105 300 105S330 185 320 250" fill="none" stroke="#cbd5e1" stroke-width="6"/>
+              <path d="M-10 65C90 85 150 35 230 55S330 155 410 175S500 225 530 235" fill="none" stroke="#3b82f6" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+              <text x="60" y="48" fill="#1d4ed8" font-size="12" font-family="sans-serif" font-weight="600">แม่น้ำน่าน</text>
+              <text x="75" y="165" fill="#64748b" font-size="11" font-family="sans-serif" transform="rotate(-12 75 165)">ทางหลวงหมายเลข 1213</text>
+              <g transform="translate(300 105)">
+                <circle cx="0" cy="-30" r="18" fill="#0066cc" opacity="0.15"/>
+                <path d="M0 0C-4-10-16-16-16-28A16 16 0 0 1 16-28C16-16 4-10 0 0Z" fill="#0066cc"/>
+                <circle cx="0" cy="-28" r="6" fill="#ffffff"/>
+              </g>
+              <rect x="326" y="65" width="168" height="46" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+              <text x="338" y="86" fill="#1e293b" font-size="13" font-family="sans-serif" font-weight="600">โรงเรียนบ้านหาดเสือเต้น</text>
+              <text x="338" y="102" fill="#64748b" font-size="11" font-family="sans-serif">ต.คุ้งตะเภา อ.เมืองอุตรดิตถ์</text>
+            </svg>
+
+            <div class="map-card-footer">
+              <span class="caption" style="color:var(--ink-muted-48);">17.658317, 100.186383 · M55P+8H6</span>
+              <a class="button-primary" style="padding:7px 16px; font-size:14px;" href="https://www.google.com/maps/search/?api=1&query=17.658317,100.186383" target="_blank" rel="noopener">
+                เปิดใน Google Maps ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FLOATING STICKY BAR ==================== -->
+  <aside class="floating-sticky-bar" id="floatingStickyBar" aria-label="Quick Actions">
+    <div class="sticky-bar-container">
+      <div class="sticky-bar-left">
+        <div class="sticky-bar-badge" aria-hidden="true"></div>
+        <div>
+          <div class="sticky-bar-text">โรงเรียนบ้านหาดเสือเต้น</div>
+          <div class="sticky-bar-sub">สพป.อุตรดิตถ์ เขต 1 · ตำบลคุ้งตะเภา</div>
+        </div>
+      </div>
+      <div class="sticky-bar-actions">
+        <a class="button-secondary-pill" style="padding: 6px 14px; font-size: 14px;" href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener">
+          Facebook ↗
+        </a>
+        <a class="button-primary" style="padding: 6px 16px; font-size: 14px;" href="#contact">
+          ติดต่อเรา
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-disclaimer">
+        <p class="fine-print">
+          1. ข้อมูลและประวัติการก่อตั้งโรงเรียนบ้านหาดเสือเต้น อ้างอิงจากบันทึกประวัติสถานศึกษาตั้งแต่ปี พ.ศ. 2496 ถึงปัจจุบัน<br>
+          2. ตัวบ่งชี้โรงเรียนคุณธรรม สพฐ. ทั้ง 24 รายการเชื่อมโยงตรงสู่เอกสารหลักฐานบนระบบ Google Sites ประจำสถานศึกษา<br>
+          3. ติดตามข่าวสาร ประกาศ และภาพกิจกรรมล่าสุดแบบเรียลไทม์ผ่านทางเพจ Facebook ทางการของโรงเรียน
+        </p>
+      </div>
+
+      <div class="footer-links-grid">
+        <div>
+          <div class="footer-col-title">รู้จักสถานศึกษา</div>
+          <ul class="footer-links-list">
+            <li><a href="#overview">ภาพรวมโรงเรียน</a></li>
+            <li><a href="#history">ประวัติศาสตร์ <span class="js-school-age">73</span> ปี</a></li>
+            <li><a href="#governance">ผู้บริหารและบุคลากร</a></li>
+            <li><a href="#governance">โครงสร้างการบริหาร 4 งาน</a></li>
+            <li><a href="https://sites.google.com/uru.ac.th/banhadsueaten-school/ขอมลพนฐาน/อำนาจหนาท" target="_blank" rel="noopener">อำนาจหน้าที่ ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">โรงเรียนคุณธรรม</div>
+          <ul class="footer-links-list">
+            <li><a href="#moral">ตัวบ่งชี้ด้านโรงเรียน (7)</a></li>
+            <li><a href="#moral">ตัวบ่งชี้ด้านผู้บริหาร (4)</a></li>
+            <li><a href="#moral">ตัวบ่งชี้ด้านครู (7)</a></li>
+            <li><a href="#moral">ตัวบ่งชี้ด้านนักเรียน (6)</a></li>
+            <li><a href="https://sites.google.com/uru.ac.th/banhadsueaten-school/โรงเรยนคณธรรม/ยทธศาสตรโรงเรยนคณธรรม" target="_blank" rel="noopener">ยุทธศาสตร์คุณธรรม ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">ระบบและบริการ</div>
+          <ul class="footer-links-list">
+            <li><a href="https://sites.google.com/uru.ac.th/banhadsueaten-school/พหปญญารายบคคล" target="_blank" rel="noopener">พหุปัญญารายบุคคล ↗</a></li>
+            <li><a href="https://calendar.google.com/calendar/embed?src=u63031020150%40uru.ac.th" target="_blank" rel="noopener">ปฏิทินกิจกรรมโรงเรียน ↗</a></li>
+            <li><a href="https://drive.google.com/drive/folders/14iVMS_cVOnLgVCRzPft0zraNzrbJgPQ8" target="_blank" rel="noopener">คลังเอกสาร Drive ↗</a></li>
+            <li><a href="https://sites.google.com/uru.ac.th/banhadsueaten-school/หนาแรก" target="_blank" rel="noopener">เว็บไซต์ Google Sites ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">ช่องทางติดต่อ</div>
+          <ul class="footer-links-list">
+            <li><a href="https://web.facebook.com/p/%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99-100090408782180/" target="_blank" rel="noopener">Facebook ทางการ ↗</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=17.658317,100.186383" target="_blank" rel="noopener">ตำแหน่ง Google Maps ↗</a></li>
+            <li><a href="#contact">ข้อมูลที่ตั้งและพิกัด</a></li>
+            <li><a href="mailto:info@banhadsueaten.ac.th">ติดต่อฝ่ายธุรการ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal-row">
+        <div>
+          ลิขสิทธิ์ © 2026 โรงเรียนบ้านหาดเสือเต้น (Bhanhadsuaten School) · สงวนลิขสิทธิ์ทุกประการ
+        </div>
+        <div class="footer-legal-links">
+          <span>สพป.อุตรดิตถ์ เขต 1</span>
+          <span>ตำบลคุ้งตะเภา</span>
+          <span>จังหวัดอุตรดิตถ์ 53000</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalHeading">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="closeSearchBtn" type="button" aria-label="ปิดการค้นหา">✕</button>
+      <h2 id="searchModalHeading" class="sr-only">ค้นหาข้อมูลโรงเรียน</h2>
+      <div class="search-input-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input class="search-input" id="searchInput" type="search" placeholder="ค้นหาข้อมูล ข่าวสาร ตัวบ่งชี้คุณธรรม..." autocomplete="off">
+      </div>
+      <ul class="search-results-list" id="searchResults"></ul>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="modalNewsTitle">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="closeNewsModal" type="button" aria-label="ปิด">✕</button>
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:10px;">
+        <span class="utility-card-badge" id="modalNewsTag"></span>
+        <span class="caption" id="modalNewsDate" style="color:var(--ink-muted-48);"></span>
+      </div>
+      <h2 class="display-md" id="modalNewsTitle" style="margin-bottom:12px;"></h2>
+      <p class="body-text" id="modalNewsDesc" style="color:var(--ink-muted-80); margin-bottom:24px;"></p>
+      <div style="display:flex; justify-content:flex-end; gap:10px;">
+        <a class="button-primary" id="modalNewsLink" href="#" target="_blank" rel="noopener">ดูรายละเอียดต้นทาง ↗</a>
+      </div>
+      <!-- 3. Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-dialog lightbox-dialog">
+      <button class="modal-close-btn" id="closeLightboxBtn" type="button" aria-label="ปิดภาพขยาย">✕</button>
+      <div class="lightbox-media-wrap">
+        <button class="lightbox-nav-btn prev" id="lightboxPrevBtn" type="button" aria-label="ภาพก่อนหน้า">‹</button>
+        <img id="lightboxImg" src="" alt="">
+        <button class="lightbox-nav-btn next" id="lightboxNextBtn" type="button" aria-label="ภาพถัดไป">›</button>
+      </div>
+      <div class="lightbox-caption-bar">
+        <div>
+          <span class="utility-card-badge" id="lightboxCategory" style="margin-bottom: 6px;"></span>
+          <h3 class="body-strong" id="lightboxTitle" style="margin: 0 0 4px;"></h3>
+          <p class="caption" id="lightboxDesc" style="color: var(--ink-muted-80); margin: 0;"></p>
+        </div>
+        <span class="caption" id="lightboxCounter" style="color: var(--ink-muted-48); white-space: nowrap;"></span>
+      </div>
+    </div>
+  </div>
+    </div>
+  </div>
+
+  <div class="toast-notice" id="toastNotice" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/apple-app.js"></script>
+</body>
+</html>
